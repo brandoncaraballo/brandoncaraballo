@@ -12,10 +12,10 @@ I'm a Computer Science student at Rutgers University with an interest in softwar
 ## Featured Projects
 
 | Project | Description |
-| --- | --- |
-| ValueLens | A resale valuation application that analyzes comparable sales and helps users make informed pricing decisions using sample market data. |
-| DJ USB Builder | A desktop application designed to streamline music library organization and DJ USB preparation. |
-| AI Outfit Stylist | A computer vision and outfit recommendation application that ranks clothing combinations based on user preferences. |
+|---|---|
+| [ValueLens](https://github.com/brandoncaraballo/valuelens) | Resale valuation application using comparable sales, weighted medians and interactive data visualization. |
+| [DJ USB Builder](https://github.com/brandoncaraballo/dj-usb-builder) | Python desktop application for audio processing, fuzzy matching and DJ USB preparation. |
+| [AI Outfit Stylist](https://github.com/brandoncaraballo/ai-outfit-stylist) | Computer vision and outfit recommendation application using OpenCV and heap-based ranking algorithms. |
 
 ## Technical Skills
 
