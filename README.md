@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Brandon Caraballo
 
-<!--
-**brandoncaraballo/brandoncaraballo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at Rutgers University with an interest in software engineering, automation, artificial intelligence, and building practical applications that solve everyday problems.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Rutgers University–New Brunswick | Expected graduation: May 2028
+- Previous software engineering internship experience
+- Interested in full-stack development, data analytics, and emerging technologies
+- Seeking Summer 2027 technology internships
+
+## Featured Projects
+
+| Project | Description |
+| --- | --- |
+| ValueLens | A resale valuation application that analyzes comparable sales and helps users make informed pricing decisions using sample market data. |
+| DJ USB Builder | A desktop application designed to streamline music library organization and DJ USB preparation. |
+| AI Outfit Stylist | A computer vision and outfit recommendation application that ranks clothing combinations based on user preferences. |
+
+## Technical Skills
+
+- **Languages:** Java, Python, JavaScript, TypeScript, SQL
+- **Development:** React, Next.js, REST APIs, Git, GitHub
+- **Fundamentals:** Data structures, algorithms, object-oriented programming, database design
+- **Engineering:** Automated testing, debugging, workflow automation
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/brandon-caraballo-946040342/)
